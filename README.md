@@ -16,7 +16,7 @@ A demo project showcasing **different strategies for API versioning in Spring Bo
 
 ---
 
-## 📦 Project Setup
+## Project Setup
 
 Clone the repository:
 
@@ -33,7 +33,7 @@ Build and run:
 
 ---
 
-## 🚀 Usage Examples
+## Usage Examples
 
 ### 1. URI Versioning
 ```bash
@@ -67,16 +67,14 @@ curl http://localhost:8080/api/users --header "API-VERSION: 2"
 
 ---
 
-## 📖 Tutorial Reference
+## Tutorial Reference
 
-This project accompanies the blog post:  
-**[API Versioning in Spring Boot – A Step-by-Step Guide](#)**  
-
-It is inspired by Baeldung’s tutorial style, with runnable examples and clear explanations.
-
+This project accompanies the post:  
+**[API Versioning in Spring](#)**  
+- (link will be added once published)  
 ---
 
-## 🧪 Running Tests
+## Running Tests
 
 ```bash
 ./mvnw test
@@ -84,7 +82,7 @@ It is inspired by Baeldung’s tutorial style, with runnable examples and clear 
 
 ---
 
-## ✅ Best Practices
+## Best Practices
 
 - Version only when necessary  
 - Document changes clearly  
